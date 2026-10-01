@@ -24,3 +24,11 @@ The more commonly used Javascript format. I am starting to understand what it's 
 Learned alot suprisingly. Time to learn more later.
 
 ---
+
+Fourth Workshop Done:
+
+Statements from the Third Workshop repeated.
+
+However, this time there were some annoyances or mistakes pre-made. I left comments on those.
+
+Didn't bother doing the bonuses, because I am running out of time.

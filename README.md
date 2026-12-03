@@ -32,3 +32,11 @@ Statements from the Third Workshop repeated.
 However, this time there were some annoyances or mistakes pre-made. I left comments on those.
 
 Didn't bother doing the bonuses, because I am running out of time.
+
+---
+
+Fifth Workshop Done:
+
+I did not have time to do the Sixth Workshop that is included in the workshop.
+
+I am on a VERY tight schedule.
